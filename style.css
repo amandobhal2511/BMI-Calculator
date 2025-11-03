@@ -34,6 +34,21 @@
     padding: 30px;
 }
 
+#button{
+    padding: 5px;
+    border-radius: 5px;
+    border: #ffffff;
+    margin-right: 40px;
+}
+
+#ans{
+    background-color: #dddddd51;
+    border-radius: 5px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
 #Guide{
     margin: 0px;
 }
